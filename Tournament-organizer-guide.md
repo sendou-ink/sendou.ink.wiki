@@ -16,7 +16,7 @@ If you select picked by TO you need to select the map pool (can also leave blank
 
 Select settings (info text on each included but if you don't understand something ask Sendou)
 
-UPDATE IMAGE new swttings sliders - invitational & strict deadlines new options
+![Screenshot 2024-05-20 173950](https://github.com/Sendouc/sendou.ink/assets/167096908/7ffe7d54-9574-49de-9044-96dd9c2f98e8)
 
 You choose format. Options currently are SE, DE, RR->SE, Swiss, & Swiss->SE. You can also include an "underground bracket" (optional bracket for teams who lost in the first two rounds of DE). 
 
@@ -66,26 +66,26 @@ Teams on purpose only see one map at a time. The idea is to encourage the teams 
 
 TO's and staff can chat and report results here.
 
-![image](https://gist.github.com/assets/38327916/575a0523-b9e6-4c73-9f6e-eeba877f3dc9)
+![296246253-575a0523-b9e6-4c73-9f6e-eeba877f3dc9](https://github.com/Sendouc/sendou.ink/assets/167096908/74e857af-91e8-43ca-a3e0-48b9409b0f49)
 
 Can also click "Undo last score" or "Reopen match" by TO if mistakes were made.
 
-![image](https://gist.github.com/assets/38327916/3c2c584c-ee85-4b41-8a5d-af44dea14f3e)
+![296246407-3c2c584c-ee85-4b41-8a5d-af44dea14f3e](https://github.com/Sendouc/sendou.ink/assets/167096908/bed9cb50-1cc8-4b68-8ff6-55f96875091c)
 
-![image](https://gist.github.com/assets/38327916/008badb1-4452-4459-b761-3ac4585d39f9)
-
+![296246461-008badb1-4452-4459-b761-3ac4585d39f9](https://github.com/Sendouc/sendou.ink/assets/167096908/9b467312-fc3f-4e90-8441-5b6b387b798e)
 
 ## Seeding
 
 Tool for seeding:
 
-![image](https://gist.github.com/assets/38327916/085364e8-a0af-4c56-ac76-5747712aeeac)
+![296243368-085364e8-a0af-4c56-ac76-5747712aeeac](https://github.com/Sendouc/sendou.ink/assets/167096908/88eb8f60-66b5-45a6-8190-eb6da366cd96)
 
-Sort automatically sorts teams based on their current season SendouQ power average. Remember to click Save seeds after modifying the order.
+Sort automatically sorts teams based on their current (or previous) season SendouQ power average. Remember to click Save seeds after modifying the order.
 
 ## Admin panel
 
-![image](https://gist.github.com/assets/38327916/196db1e0-dc9a-40b6-87b5-03035a7c3bd8)
+![296243560-196db1e0-dc9a-40b6-87b5-03035a7c3bd8](https://github.com/Sendouc/sendou.ink/assets/167096908/db2bbb2d-330f-47c2-aa7e-d5d6678ba018)
+
 
 ### Edit event info / delete event
 
