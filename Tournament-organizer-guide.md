@@ -20,15 +20,15 @@ Select settings (info text on each included but if you don't understand somethin
 
 You choose format. Options currently are SE, DE, RR->SE, Swiss, & Swiss->SE. You can also include an "underground bracket" (optional bracket for teams who lost in the first two rounds of DE). 
 
-<img width="499" alt="image" src="https://gist.github.com/assets/38327916/c70835bd-7ca5-4069-91e4-a1f3e4714193">
+![image](https://github.com/Sendouc/sendou.ink/assets/167096908/76b5c9af-2f66-4cbe-bd53-20b4eccd655a)
 
 There is also support for Round Robin and Swiss to lead into many brackets ("top cut", "bravo bracket" etc.) c
 
-UPDATE IMAGES - round robin looks different now, swiss has been added, also show new sliders for third place match and check in
+![image](https://github.com/Sendouc/sendou.ink/assets/167096908/1c4a5795-7732-4a6d-a74b-47fe2355603e)
 
 You can use the template function to copy over all settings from previous tournaments, including staff from that tournament. Only tournament name and date/time will not be filled.
 
-UPDATE IMAGE of templates drop down menu
+![Screenshot 2024-05-20 194211](https://github.com/Sendouc/sendou.ink/assets/167096908/8ad7f282-6862-4e96-9e68-4ff3b327918e)
 
 Tournaments appear on calendar automatically with logo (has to be set manually by Sendou right now), team count, participant count, and ranked/unranked status:
 
