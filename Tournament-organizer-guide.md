@@ -22,9 +22,11 @@ You choose format. Options currently are SE, DE, RR->SE, Swiss, & Swiss->SE. You
 
 ![image](https://github.com/Sendouc/sendou.ink/assets/167096908/76b5c9af-2f66-4cbe-bd53-20b4eccd655a)
 
-There is also support for Round Robin and Swiss to lead into many brackets ("top cut", "bravo bracket" etc.) c
+There is also support for Round Robin and Swiss to lead into many brackets ("top cut", "bravo bracket" etc.)
 
 ![image](https://github.com/Sendouc/sendou.ink/assets/167096908/1c4a5795-7732-4a6d-a74b-47fe2355603e)
+
+![image](https://github.com/Sendouc/sendou.ink/assets/167096908/cc691e07-8245-4ad3-b72f-3091001d3281)
 
 You can use the template function to copy over all settings from previous tournaments, including staff from that tournament. Only tournament name and date/time will not be filled.
 
@@ -32,7 +34,7 @@ You can use the template function to copy over all settings from previous tourna
 
 Tournaments appear on calendar automatically with logo (has to be set manually by Sendou right now), team count, participant count, and ranked/unranked status:
 
-UPDATE IMAGE to show ranked/unrakned badge
+![image](https://github.com/Sendouc/sendou.ink/assets/167096908/31607d23-7164-4b90-bc44-871651c69612)
 
 ## Team registration
 
@@ -56,9 +58,13 @@ If people want to participate and don't have a team they can register as a sub:
 
 ## Bracket
 
-Click "Start the bracket" when check in is done and you are happy with the seeding (this option only unlocks at the set tournament start time). If you are using a map pool and not maps picked by the team, you can set map/mode for each game here. You can also select a pick/ban option to use for selected rounds - current options are counterpick and ban 2.
+Click "Start the bracket" when check in is done and you are happy with the seeding (this option only unlocks at the set tournament start time). If you are using a map pool and not maps picked by the team, you can set map/mode for each game here. If you hover over a map/mode, games with the same combo will appear highlighted.
 
-UPDATE IMAGES for both types of map picking
+![image](https://github.com/Sendouc/sendou.ink/assets/167096908/176bfd22-e055-4bad-aaf7-110862f2e025)
+
+You can also select a pick/ban option to use for selected rounds - current options are counterpick and ban 2.
+
+![image](https://github.com/Sendouc/sendou.ink/assets/167096908/170374b6-970c-44bc-b4ef-0ae80d386e97)
 
 ## Match page
 
