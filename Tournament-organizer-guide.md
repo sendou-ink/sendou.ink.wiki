@@ -1,0 +1,140 @@
+This document details sendou.ink tournament platform features.
+
+## Adding new tournament
+
+If you have permissions you can create a tournament using the same form that you use to add events to the calendar. Permissions have to be given manually by Sendou currently:
+
+![image](https://gist.github.com/assets/38327916/7afd9877-77b2-4fa7-abf2-a478c39044f6)
+
+While you create a tournament you also need to select map list picking style. If you choose prepicked SZ/TC/RM/CB format then you also need to select tiebreaker maps at this stage:
+
+![image](https://gist.github.com/assets/38327916/37f42b4e-53d1-4f9c-af4e-7acd749961be)
+
+If you select picked by TO you need to select the map pool (can also leave blank and do it later but won't be able to start brackets before it is set)
+
+![image](https://gist.github.com/assets/38327916/7b03811a-218e-4677-a5d2-5f5702f83763)
+
+Select settings (info text on each included but if you don't understand something ask Sendou)
+
+UPDATE IMAGE new swttings sliders - invitational & strict deadlines new options
+
+You choose format. Options currently are SE, DE, RR->SE, Swiss, & Swiss->SE. You can also include an "underground bracket" (optional bracket for teams who lost in the first two rounds of DE). 
+
+<img width="499" alt="image" src="https://gist.github.com/assets/38327916/c70835bd-7ca5-4069-91e4-a1f3e4714193">
+
+There is also support for Round Robin and Swiss to lead into many brackets ("top cut", "bravo bracket" etc.) c
+
+UPDATE IMAGES - round robin looks different now, swiss has been added, also show new sliders for third place match and check in
+
+You can use the template function to copy over all settings from previous tournaments, including staff from that tournament. Only tournament name and date/time will not be filled.
+
+UPDATE IMAGE of templates drop down menu
+
+Tournaments appear on calendar automatically with logo (has to be set manually by Sendou right now), team count, participant count, and ranked/unranked status:
+
+UPDATE IMAGE to show ranked/unrakned badge
+
+## Team registration
+
+![image](https://gist.github.com/assets/38327916/d32c66c0-14d5-4f88-bf5a-47b1d89a2201)
+
+Teams have to complete the steps if they want to play: team name, whether they want to host or not (system automatically takes it in account), fill roster (min 4, max 8, not configurable by TO at the moment), Splattercolour Screen preference and/or map picks if these are enabled, & check-in when it's open.
+
+Check-in starts 1 hour before tournament starts and ends when tournament is scheduled to start. This is not configurable at the moment.
+
+## Team page
+
+Info about team, map pool selected & tournament results.
+
+![image](https://gist.github.com/assets/38327916/a8db1147-cdc9-4024-9695-a3c70440c4bc)
+
+## Subs
+
+If people want to participate and don't have a team they can register as a sub:
+
+![image](https://gist.github.com/assets/38327916/fb5f39de-6a6b-4611-8865-ad8c971a63c9)
+
+## Bracket
+
+Click "Start the bracket" when check in is done and you are happy with the seeding (this option only unlocks at the set tournament start time). If you are using a map pool and not maps picked by the team, you can set map/mode for each game here. You can also select a pick/ban option to use for selected rounds - current options are counterpick and ban 2.
+
+UPDATE IMAGES for both types of map picking
+
+## Match page
+
+Teams on purpose only see one map at a time. The idea is to encourage the teams to report the score live so that bracket is always fully up to date and we could use this data for auto-updating results on stream for example.
+
+TO's and staff can chat and report results here.
+
+![image](https://gist.github.com/assets/38327916/575a0523-b9e6-4c73-9f6e-eeba877f3dc9)
+
+Can also click "Undo last score" or "Reopen match" by TO if mistakes were made.
+
+![image](https://gist.github.com/assets/38327916/3c2c584c-ee85-4b41-8a5d-af44dea14f3e)
+
+![image](https://gist.github.com/assets/38327916/008badb1-4452-4459-b761-3ac4585d39f9)
+
+
+## Seeding
+
+Tool for seeding:
+
+![image](https://gist.github.com/assets/38327916/085364e8-a0af-4c56-ac76-5747712aeeac)
+
+Sort automatically sorts teams based on their current season SendouQ power average. Remember to click Save seeds after modifying the order.
+
+## Admin panel
+
+![image](https://gist.github.com/assets/38327916/196db1e0-dc9a-40b6-87b5-03035a7c3bd8)
+
+### Edit event info / delete event
+
+Delete = obvious (be careful with this). By editing event info you can change some details such as event name or description.
+
+### Staff
+
+Give permissions per user per tournament:
+
+> Organizer has same permissions as you expect adding/removing staff, editing calendar event info and deleting the tournament. Streamer can only talk in chats and see room password/pool.
+
+### Cast Twitch accounts
+
+> Twitch account where the tournament is casted. Player streams are added automatically based on their profile data. You can also enter multiple accounts, just separate them with a comma e.g. "sendouc,leanny"
+
+### Participant list download
+
+Download participant list in a couple different formats. One I use a lot is one that downloads not checked in participants and pings all the people in the rosters of those teams.
+
+## Contributing to SendouQ leaderboards/ranking
+
+If tournament happens during the season it automatically counts for rankings (can be disabled in setings, gimmick and skill capped tournaments must always be unranked). Each set of the tournament is treated as a SendouQ match for the ranking essentially.
+
+Teams can't drop so if they don't want to play anymore they have to take losses for the remaining matches.
+
+## Badges
+
+Given manually still.
+
+## Results to user pages
+
+Added automatically after tournament is done and locked by TO.
+
+## Best of
+
+Can be configured when bracket starts. Options are Bo3, Bo5, and Bo7 for elimination brackets, as well as Play All 3/5/7 for groups.
+> By default:
+> Groups is all Bo3.
+> Winners is first two rounds of Bo3 to Bo5.
+> Losers is all Bo3 except Bo5 finals.
+
+## Team cap
+
+No built-in mechanism for that currently. As a workaround you can check out teams after check in is over. You can export a list that has the teams in registration order.
+
+## API
+
+API access is available:
+- User info
+- Tournament info
+- Tournament teams info
+- Tournament match info (including full map list for the stream)
