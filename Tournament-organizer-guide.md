@@ -4,15 +4,15 @@ This document details sendou.ink tournament platform features.
 
 If you have permissions you can create a tournament using the same form that you use to add events to the calendar. Permissions have to be given manually by Sendou currently:
 
-![image](https://gist.github.com/assets/38327916/7afd9877-77b2-4fa7-abf2-a478c39044f6)
+![296508790-7afd9877-77b2-4fa7-abf2-a478c39044f6](https://github.com/Sendouc/sendou.ink/assets/167096908/f4694d10-861e-4111-abaa-75b6a6c22d70)
 
 While you create a tournament you also need to select map list picking style. If you choose prepicked SZ/TC/RM/CB format then you also need to select tiebreaker maps at this stage:
 
-![image](https://gist.github.com/assets/38327916/37f42b4e-53d1-4f9c-af4e-7acd749961be)
+![296241331-37f42b4e-53d1-4f9c-af4e-7acd749961be](https://github.com/Sendouc/sendou.ink/assets/167096908/25677a11-c93a-40af-8f2f-211e6fe5bd21)
 
 If you select picked by TO you need to select the map pool (can also leave blank and do it later but won't be able to start brackets before it is set)
 
-![image](https://gist.github.com/assets/38327916/7b03811a-218e-4677-a5d2-5f5702f83763)
+![315217263-7b03811a-218e-4677-a5d2-5f5702f83763](https://github.com/Sendouc/sendou.ink/assets/167096908/4cd8978c-8c2f-437d-b385-b72d84ad72c3)
 
 Select settings (info text on each included but if you don't understand something ask Sendou)
 
@@ -36,7 +36,7 @@ UPDATE IMAGE to show ranked/unrakned badge
 
 ## Team registration
 
-![image](https://gist.github.com/assets/38327916/d32c66c0-14d5-4f88-bf5a-47b1d89a2201)
+![296241988-d32c66c0-14d5-4f88-bf5a-47b1d89a2201](https://github.com/Sendouc/sendou.ink/assets/167096908/b2c5f4ea-09d6-4d1d-ac63-e3a8b9fc2cb7)
 
 Teams have to complete the steps if they want to play: team name, whether they want to host or not (system automatically takes it in account), fill roster (min 4, max 8, not configurable by TO at the moment), Splattercolour Screen preference and/or map picks if these are enabled, & check-in when it's open.
 
@@ -46,13 +46,13 @@ Check-in starts 1 hour before tournament starts and ends when tournament is sche
 
 Info about team, map pool selected & tournament results.
 
-![image](https://gist.github.com/assets/38327916/a8db1147-cdc9-4024-9695-a3c70440c4bc)
+![296245151-a8db1147-cdc9-4024-9695-a3c70440c4bc](https://github.com/Sendouc/sendou.ink/assets/167096908/83680d2b-29dc-44df-9b21-f97e2af4d1d7)
 
 ## Subs
 
 If people want to participate and don't have a team they can register as a sub:
 
-![image](https://gist.github.com/assets/38327916/fb5f39de-6a6b-4611-8865-ad8c971a63c9)
+![296245616-fb5f39de-6a6b-4611-8865-ad8c971a63c9](https://github.com/Sendouc/sendou.ink/assets/167096908/b6c5d1a5-d021-4a47-8284-342fdb226f00)
 
 ## Bracket
 
